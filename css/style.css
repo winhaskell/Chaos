@@ -1,0 +1,272 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "PingFang SC", "Microsoft YaHei", -apple-system, sans-serif;
+  background-color: #0b0f19;
+  color: #e2e8f0;
+  line-height: 1.7;
+}
+
+/* 顶部英雄区 */
+.hero {
+  background: radial-gradient(circle at 50% 20%, #1e293b 0%, #0b0f19 80%);
+  padding: 72px 20px 60px;
+  text-align: center;
+  border-bottom: 1px solid #1e293b;
+}
+
+.hero-content {
+  max-width: 780px;
+  margin: 0 auto;
+}
+
+.badge {
+  display: inline-block;
+  padding: 6px 14px;
+  background: rgba(56, 189, 248, 0.12);
+  color: #38bdf8;
+  border: 1px solid rgba(56, 189, 248, 0.3);
+  border-radius: 20px;
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  margin-bottom: 18px;
+}
+
+.hero h1 {
+  font-size: 40px;
+  color: #f8fafc;
+  letter-spacing: 2px;
+  margin-bottom: 16px;
+}
+
+.hero p {
+  font-size: 17px;
+  color: #94a3b8;
+  margin-bottom: 28px;
+}
+
+.btn-primary {
+  display: inline-block;
+  padding: 12px 28px;
+  background: linear-gradient(90deg, #0284c7, #38bdf8);
+  color: #0b0f19;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: transform 0.2s, opacity 0.2s;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  opacity: 0.92;
+}
+
+.container {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 20px 20px 64px;
+}
+
+.section {
+  margin-top: 64px;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 36px;
+}
+
+.en-tag {
+  display: block;
+  font-size: 12px;
+  color: #38bdf8;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+}
+
+.section-header h2 {
+  font-size: 28px;
+  color: #f8fafc;
+}
+
+.sub-desc {
+  margin-top: 10px;
+  font-size: 15px;
+  color: #94a3b8;
+}
+
+/* 三列对比卡片 */
+.compare-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.card {
+  background: #131a2a;
+  border: 1px solid #1e293b;
+  border-radius: 12px;
+  padding: 26px;
+}
+
+.highlight-card {
+  border-color: #38bdf8;
+  background: linear-gradient(180deg, rgba(56, 189, 248, 0.08), #131a2a);
+}
+
+.card h3 {
+  font-size: 19px;
+  color: #f8fafc;
+  margin-bottom: 12px;
+}
+
+.card p {
+  font-size: 14px;
+  color: #cbd5e1;
+}
+
+/* 交互实验室画布 */
+.canvas-wrapper {
+  background: #060911;
+  border: 1px solid #1e293b;
+  border-radius: 14px;
+  padding: 16px;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.5);
+}
+
+#lorenzCanvas {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+  background: #05070e;
+}
+
+.lab-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 16px;
+  flex-wrap: wrap;
+}
+
+.btn-control {
+  padding: 10px 20px;
+  background: #38bdf8;
+  color: #0b0f19;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn-control.secondary {
+  background: #1e293b;
+  color: #e2e8f0;
+}
+
+.status-text {
+  font-size: 13px;
+  color: #94a3b8;
+  font-family: monospace;
+}
+
+/* 四大概念网格 */
+.concept-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.concept-item {
+  background: #131a2a;
+  border: 1px solid #1e293b;
+  border-radius: 12px;
+  padding: 26px;
+}
+
+.concept-item .num {
+  font-size: 24px;
+  font-weight: bold;
+  color: #38bdf8;
+  font-family: monospace;
+  margin-bottom: 8px;
+}
+
+.concept-item h3 {
+  font-size: 18px;
+  color: #f8fafc;
+  margin-bottom: 10px;
+}
+
+.concept-item p {
+  font-size: 14px;
+  color: #cbd5e1;
+}
+
+code {
+  background: #1e293b;
+  padding: 2px 6px;
+  border-radius: 4px;
+  color: #fbbf24;
+}
+
+/* 参考链接 */
+.ref-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.ref-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #131a2a;
+  border: 1px solid #1e293b;
+  padding: 20px 24px;
+  border-radius: 10px;
+  text-decoration: none;
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.ref-card:hover {
+  border-color: #38bdf8;
+  transform: translateX(4px);
+}
+
+.ref-card h4 {
+  color: #f8fafc;
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+
+.ref-card p {
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.ref-card .arrow {
+  color: #38bdf8;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.footer {
+  text-align: center;
+  padding: 28px 20px;
+  border-top: 1px solid #1e293b;
+  color: #64748b;
+  font-size: 13px;
+}
+
+@media (max-width: 768px) {
+  .hero h1 { font-size: 28px; }
+  .compare-grid, .concept-grid { grid-template-columns: 1fr; }
+}
