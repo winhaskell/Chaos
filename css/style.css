@@ -270,3 +270,20 @@ code {
   .hero h1 { font-size: 28px; }
   .compare-grid, .concept-grid { grid-template-columns: 1fr; }
 }
+
+
+
+
+/* 页脚设计者链接与鼠标悬停变色效果 */
+.footer a {
+  color: #38bdf8; /* 默认冰蓝色，与页面科技主题呼应 */
+  text-decoration: none;
+  font-weight: bold;
+  border-bottom: 1px dashed rgba(56, 189, 248, 0.5);
+  transition: color 0.25s ease, border-color 0.25s ease;
+}
+
+.footer a:hover {
+  color: #fbbf24; /* 鼠标放上去变成琥珀金色 */
+  border-bottom-color: #fbbf24;
+}
