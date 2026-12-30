@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>混沌科学 Chaos · 介于随机与可预测之间的隐藏秩序</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- 顶部英雄区 -->
+  <header class="hero">
+    <div class="hero-content">
+      <span class="badge">CHAOS THEORY · 复杂系统科学科普</span>
+      <h1>混沌：无序中的隐藏秩序</h1>
+      <p>一只南美洲亚马逊河流域热带雨林中的蝴蝶，偶尔扇动几下翅膀，两周后可能引发美国得克萨斯州的一场龙卷风。</p>
+      <a href="#lab" class="btn-primary">进入“蝴蝶效应”交互实验室 ↓</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- 模块一：什么是混沌？（源自 WEF 复杂系统科学家科普核心译述） -->
+    <section class="section">
+      <div class="section-header">
+        <span class="en-tag">WHAT IS CHAOS · 核心定义</span>
+        <h2>混沌不是“随机”，而是“对初始条件极度敏感”</h2>
+      </div>
+      <div class="compare-grid">
+        <div class="card">
+          <h3>🎲 完全随机（Random）</h3>
+          <p>例如掷骰子或抛硬币。每一次结果彼此独立，没有任何内在公式决定下一次会出现什么，短期和长期都无法预测。</p>
+        </div>
+        <div class="card highlight-card">
+          <h3>🦋 确定性混沌（Chaos）</h3>
+          <p>例如天气系统、湍流与双摆运动。它们严格遵循牛顿力学或流体方程，但<strong>当前时刻极其微小的误差，会随时间呈指数级放大</strong>，导致短期可预测、长期彻底失控。</p>
+        </div>
+        <div class="card">
+          <h3>🕰️ 钟表式可预测（Predictable）</h3>
+          <p>例如行星公转或单摆运动。只要知道初始位置和速度，一百年后的位置也能分毫不差地计算出来。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 模块二：HTML5 Canvas 实时交互实验室 -->
+    <section id="lab" class="section lab-section">
+      <div class="section-header">
+        <span class="en-tag">INTERACTIVE LAB · 实时数学模拟</span>
+        <h2>洛伦兹吸引子与“蝴蝶效应”对比实验</h2>
+        <p class="sub-desc">下方同时释放两条蓝色与金色的气象轨迹，它们的初始位置仅相差 <strong>0.0001</strong>。观察它们如何在前期几乎重合，随后突然分道扬镳！</p>
+      </div>
+
+      <div class="canvas-wrapper">
+        <canvas id="lorenzCanvas" width="860" height="440"></canvas>
+        <div class="lab-controls">
+          <button id="btnReset" class="btn-control">🔄 重新释放双轨迹（微差 0.0001）</button>
+          <button id="btnClear" class="btn-control secondary">🧹 清空画布</button>
+          <span id="stepCounter" class="status-text">演化步数：0</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 模块三：四大核心概念（源自《混沌：开创新科学》经典脉络） -->
+    <section class="section">
+      <div class="section-header">
+        <span class="en-tag">KEY CONCEPTS · 《混沌：开创新科学》经典脉络</span>
+        <h2>改变人类世界观的四大发现</h2>
+      </div>
+      <div class="concept-grid">
+        <div class="concept-item">
+          <div class="num">01</div>
+          <h3>蝴蝶效应（Butterfly Effect）</h3>
+          <p>1961 年气象学家爱德华·洛伦兹在计算机模拟天气时，仅因将初始参数 <code>0.506127</code> 简写为 <code>0.506</code>，便得到了截然相反的天气趋势，宣告了长期天气预报的理论极限。</p>
+        </div>
+        <div class="concept-item">
+          <div class="num">02</div>
+          <h3>奇异吸引子（Strange Attractor）</h3>
+          <p>混沌系统虽然从不重复自己的轨迹，但也绝不会无限发散，而是被牢牢束缚在一个优雅的几何结构中——洛伦兹方程画出的轨迹，宛如一只永恒扇动双翼的蝴蝶。</p>
+        </div>
+        <div class="concept-item">
+          <div class="num">03</div>
+          <h3>分形几何（Fractal Geometry）</h3>
+          <p>曼德博发现自然界并非由欧几里得直线与圆球构成。无论是蜿蜒的海岸线、雪花的结晶，还是人类的肺部支气管，局部与整体都呈现出惊人的“自相似性”。</p>
+        </div>
+        <div class="concept-item">
+          <div class="num">04</div>
+          <h3>天气不可测，但气候可测</h3>
+          <p>正如复杂系统科学家 Mitchell Newberry 所指出：我们无法预测明年今日某地是否下雨（混沌天气），但能准确预测未来十年的全球平均升温趋势（宏观统计气候）。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 模块四：延伸阅读与参考来源 -->
+    <section class="section ref-section">
+      <div class="section-header">
+        <span class="en-tag">REFERENCES · 延伸阅读与参考资料</span>
+        <h2>推荐深入探索的经典读物</h2>
+      </div>
+      <div class="ref-list">
+        <a href="https://weread.qq.com/web/bookDetail/bb132ed0727525eabb1ac6e2" target="_blank" rel="noopener noreferrer" class="ref-card">
+          <div>
+            <h4>📚 《混沌：开创新科学》（Chaos: Making a New Science）</h4>
+            <p>作者：詹姆斯·格雷克（James Gleick） · 混沌理论科普史上的里程碑之作（点击前往微信读书查看）</p>
+          </div>
+          <span class="arrow">→</span>
+        </a>
+        <a href="https://www.weforum.org/stories/climate-action-and-waste-reduction/chaos-complex-systems-scientist-explains" target="_blank" rel="noopener noreferrer" class="ref-card">
+          <div>
+            <h4>🌐 世界经济论坛（WEF）：什么是混沌？复杂系统科学家为你解读</h4>
+            <p>作者：Mitchell Newberry（密歇根大学复杂系统助理教授） · 深入浅出解析随机、混沌与气候预测</p>
+          </div>
+          <span class="arrow">→</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2027 混沌科学科普空间 · 探索复杂世界中的隐藏秩序</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
